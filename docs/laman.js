@@ -16,7 +16,7 @@
   // Papan bergerak di halaman depan. Fotonya tetap di bawahnya kalau film tidak bisa diputar.
   const film = find('film');
   if (!isThrifty) {
-    film.src = matchMedia('(max-width: 760px)').matches ? 'film/papan-tegak.mp4' : 'film/papan.mp4';
+    film.src = matchMedia('(max-width: 760px)').matches ? 'film/papan-tegak.mp4?v=0e29c1d9' : 'film/papan.mp4?v=0e29c1d9';
     film.addEventListener('playing', () => film.classList.add('jalan'), { once: true });
     film.play().catch(() => {});
     new IntersectionObserver(([e]) => e.isIntersecting ? film.play().catch(() => {}) : film.pause()).observe(film);
