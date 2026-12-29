@@ -67,7 +67,7 @@ footer{background:var(--kayu);color:#f5e4c8;padding-block:34px;font-size:15px}
 .depan picture img{object-position:50% 100%}
 .depan picture::after{background:linear-gradient(rgba(6,48,64,.9) 0,rgba(6,48,64,.72) 46%,rgba(6,48,64,0) 78%)}
 .judul{align-self:start;padding-top:12px}
-.depan nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-inline:8px}.depan nav a{flex:none}
+.depan nav{flex-wrap:nowrap;justify-content:space-between;gap:0;padding-inline:calc(var(--tepi) - 6px)}.depan nav a{padding:0 6px;font-size:clamp(13px,4vw,16px)}
 .mode>div{grid-template-columns:1fr}.rilis{grid-template-columns:1fr}}
 @media(max-width:480px){.pelancong ul{gap:14px 4px}.pelancong li{font-size:13px;font-weight:400}.saring{gap:6px}.saring button{padding:0 8px;font-size:14px}.cara{gap:26px 18px}.cara h3{font-size:18px}.cara p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -169,3 +169,9 @@ footer{padding-bottom:44px}
 @media(max-width:760px){.depan video{object-position:50% 100%}.depan::after{background:linear-gradient(rgba(6,48,64,.9) 0,rgba(6,48,64,.72) 46%,rgba(6,48,64,0) 78%)}.ombak{height:30px;width:400%}.ombak.atas{top:-29px}.balon{top:-56px;width:60px}.awan{top:0}.awan.kiri{display:none}.langit img:nth-child(1){top:54%}.langit img:nth-child(2){top:78%}.langit img:nth-child(3){top:63%}}
 @media(min-width:761px) and (max-width:1150px){.depan::after{background:linear-gradient(90deg,rgba(6,48,64,.9) 0,rgba(6,48,64,.78) 45%,rgba(6,48,64,0) 82%)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .muncul{opacity:1;transform:none}.langit{display:none}}
+/* Awan dan pesawat tidak lewat di belakang tulisan. */
+.langit{left:44%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
+@media(max-width:760px){.langit{left:0;top:430px;-webkit-mask-image:none;mask-image:none}.langit img:nth-child(1){top:4%}.langit img:nth-child(2){top:58%}.langit img:nth-child(3){top:26%}}
+@media(max-width:480px){.pelancong ul{gap:14px 0}.pelancong li{font-size:12px}.pelancong span{margin-inline:-6px}}
+.pelancong ul{overflow:visible;clip-path:inset(-30px -30px 0)}
+@media(max-width:350px){.pelancong li{font-size:11px}}
