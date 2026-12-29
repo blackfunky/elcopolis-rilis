@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elcopolis: Eltraventure</title>
+<meta name="description" content="Game papan keliling dunia untuk 4 pemain di Android. Kuasai kota, bangun landmark, dan menangkan dunia dengan 30 kartu skill.">
+<meta property="og:title" content="Elcopolis: Eltraventure">
+<meta property="og:description" content="Game papan keliling dunia untuk 4 pemain di Android, gratis.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blackfunky.github.io/elcopolis-rilis/">
+<meta property="og:image" content="https://blackfunky.github.io/elcopolis-rilis/img/bagikan.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f5d74">
+<link rel="icon" href="img/ikon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@700;900&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<header class="depan">
+  <picture>
+    <source media="(max-width: 760px)" srcset="img/papan-tegak.jpg" width="1000" height="1416">
+    <img src="img/papan.jpg" width="2200" height="1238" alt="Papan Elcopolis di atas pulau, dikelilingi laut, awan, dan balon udara">
+  </picture>
+  <nav aria-label="Bagian halaman">
+    <a href="#menang">Cara menang</a><a href="#skill">Skill</a><a href="#mode">Mode</a><a href="#pasang">Memasang</a><a href="#baru">Yang baru</a>
+  </nav>
+  <div class="judul">
+    <h1>Elcopolis <span>Eltraventure</span></h1>
+    <p>Kuasai kota, bangun landmark, dan menangkan dunia melalui strategi kartu skill.</p>
+    <a class="unduh" id="unduh" href="https://github.com/blackfunky/elcopolis-rilis/releases/latest">Unduh untuk Android</a>
+    <p class="rinci"><span id="versi">Versi terbaru</span>, gratis. Untuk Android 8 ke atas, HP 64-bit.</p>
+  </div>
+</header>
+
+<main>
+<section id="menang" class="kertas">
+  <div class="isi">
+    <h2>Empat cara untuk menang</h2>
+    <p class="antar">Empat pemain mengelilingi 40 petak berisi negara, landmark, dan festival dunia. Siapa pun yang lebih dulu memenuhi salah satu syarat ini langsung menang.</p>
+    <ol class="cara">
+      <li><svg data-cara="transport" viewBox="0 0 110 110" aria-hidden="true"></svg><h3>Semua transportasi</h3><p>Kuasai bandara, pelabuhan, terminal, dan stasiun. Satu ada di tiap sisi papan.</p></li>
+      <li><svg data-cara="negara" viewBox="0 0 110 110" aria-hidden="true"></svg><h3>Tiga negara lengkap</h3><p>Miliki ketiga petak dari tiga negara. Sewa di negara yang lengkap juga jadi dua kali lipat.</p></li>
+      <li><svg data-cara="sisi" viewBox="0 0 110 110" aria-hidden="true"></svg><h3>Satu sisi papan</h3><p>Semua petak yang bisa dimiliki di satu sisi papan jadi milik Anda.</p></li>
+      <li><svg data-cara="akhir" viewBox="0 0 110 110" aria-hidden="true"></svg><h3>Yang terakhir bertahan</h3><p>Tiga lawan bangkrut, dan Anda masih berdiri.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="skill" class="laut">
+  <div class="isi">
+    <h2>30 skill, 30 adegan</h2>
+    <p class="antar">Tiap kartu hanya ada satu di setiap pertandingan, dan masing-masing punya adegannya sendiri di papan.</p>
+    <div class="adegan">
+      <figure class="besar"><img src="img/flood.jpg" width="960" height="720" loading="lazy" alt="Ombak besar menyapu petak Pelabuhan Sydney"><figcaption>Flood</figcaption></figure>
+      <figure><img src="img/wings.jpg" width="960" height="720" loading="lazy" alt="Sayap bercahaya terbuka di belakang seorang pemain"><figcaption>Angel Wings</figcaption></figure>
+      <figure><img src="img/sword.jpg" width="960" height="720" loading="lazy" alt="Pedang besar terhunus di depan pemain dengan cahaya di sekelilingnya"><figcaption>King Arthur's Sword</figcaption></figure>
+      <figure><img src="img/blizzard.jpg" width="960" height="720" loading="lazy" alt="Kristal es tumbuh di petak Meksiko"><figcaption>Blizzard</figcaption></figure>
+      <figure><img src="img/treasure.jpg" width="960" height="720" loading="lazy" alt="Peti harta terbuka dan koin melompat keluar"><figcaption>Old Treasure Map</figcaption></figure>
+    </div>
+    <div class="saring" role="group" aria-label="Jenis kartu">
+      <button type="button" data-jenis="A" aria-pressed="true">Attack (12)</button><button type="button" data-jenis="D" aria-pressed="false">Defense (8)</button><button type="button" data-jenis="G" aria-pressed="false">Gameplay (10)</button>
+    </div>
+    <ul class="kartu" id="kartu" aria-live="polite"></ul>
+  </div>
+</section>
+
+<section id="mode" class="kertas">
+  <div class="isi dua">
+    <div>
+      <h2>Sendiri, satu HP, atau online</h2>
+      <p class="antar">Dalam mode online ada chat, emote, dan voice. Mikrofon tetap mati sampai Anda menyalakannya.</p>
+      <img class="foto" src="img/quake.jpg" width="960" height="720" loading="lazy" alt="Retakan dan batu muncul di sekitar Kastil Osaka">
+    </div>
+    <dl class="mode">
+      <div><dt>Single Player</dt><dd>Anda melawan 3 bot, tanpa internet. Bot bisa Easy, Normal, atau Hard.</dd></div>
+      <div><dt>Local Multiplayer</dt><dd>2 sampai 4 orang bergantian memakai satu HP, tanpa internet.</dd></div>
+      <div><dt>Room Private</dt><dd>Main dengan teman lewat kode room. Kursi kosong diisi bot, dan sampai 4 teman bisa menonton.</dd></div>
+      <div><dt>Casual</dt><dd>4 pemain tanpa bot. Dapat XP untuk menaikkan level.</dd></div>
+      <div><dt>Ranked</dt><dd>4 pemain tanpa bot. Dapat RP dan XP, mulai dari rank Tourist.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="pelancong" aria-label="Delapan pelancong">
+  <div class="isi">
+    <h2>Pilih pelancong Anda</h2>
+    <ul id="pelancong"></ul>
+  </div>
+</section>
+
+<section id="pasang" class="kertas">
+  <div class="isi dua">
+    <div>
+      <h2>Cara memasang</h2>
+      <p class="antar">Game ini belum ada di Play Store, jadi Android akan bertanya dulu sebelum memasangnya.</p>
+      <a class="unduh gelap" id="unduh2" href="https://github.com/blackfunky/elcopolis-rilis/releases/latest">Unduh untuk Android</a>
+    </div>
+    <ol class="langkah">
+      <li><h3>Unduh APK-nya</h3><p>Buka halaman ini di HP, lalu ketuk tombol unduh.</p></li>
+      <li><h3>Izinkan browser memasang aplikasi</h3><p>Buka file yang sudah diunduh. Kalau Android melarang, ketuk Setelan, nyalakan izin untuk browser Anda, lalu kembali.</p></li>
+      <li><h3>Pasang dan main</h3><p>Untuk main online, buat akun dengan nama dan kata sandi. Tidak perlu email.</p></li>
+    </ol>
+  </div>
+  <div class="isi catatan">
+    <p><strong>Sudah punya gamenya?</strong> Dari versi 1.6 ke atas, cukup ketuk Perbarui di menu game.</p>
+    <p><strong>Online terasa lama tersambung?</strong> Server gratisnya tidur kalau lama tidak dipakai. Tunggu sekitar setengah menit, lalu coba lagi.</p>
+  </div>
+</section>
+
+<section id="baru" class="laut">
+  <div class="isi">
+    <h2>Yang baru</h2>
+    <div id="rilis" class="rilis"></div>
+    <p><a class="semua" href="https://github.com/blackfunky/elcopolis-rilis/releases">Lihat semua versi di GitHub</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="isi"><p>Elcopolis: Eltraventure. Uang di dalam game bukan uang sungguhan, dan tidak ada yang dijual di dalamnya.</p></div>
+</footer>
+<script src="data.js"></script>
+<script src="laman.js"></script>
+</body>
+</html>
