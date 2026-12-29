@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="docs/img/flood.jpg" alt="Ombak Flood menyapu petak" width="280">
-  <img src="docs/img/wings.jpg" alt="Sayap Angel Wings terbuka" width="280">
-  <img src="docs/img/sword.jpg" alt="King Arthur's Sword terhunus" width="280">
+  <img src="docs/img/flood.jpg" alt="Ombak Flood menyapu petak" width="32%">
+  <img src="docs/img/wings.jpg" alt="Sayap Angel Wings terbuka" width="32%">
+  <img src="docs/img/sword.jpg" alt="King Arthur's Sword terhunus" width="32%">
 </p>
 
 ## Cara memasang

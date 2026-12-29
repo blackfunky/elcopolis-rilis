@@ -83,3 +83,4 @@ footer{background:var(--kayu);color:#f5e4c8;padding-block:34px;font-size:15px}
 @media(max-width:480px){.pelancong ul{gap:14px 4px}.pelancong li{font-size:13px;font-weight:400}.saring{gap:8px}.saring button{padding:0 11px;font-size:15px}.cara{gap:26px 18px}.cara h3{font-size:18px}.cara p{font-size:16px}.adegan{gap:8px}figcaption{font-size:16px;padding:22px 10px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .foto{border-radius:14px;margin-top:26px;aspect-ratio:16/10;object-fit:cover;width:100%}
+@media(min-width:761px) and (max-width:1150px){.depan picture::after{background:linear-gradient(90deg,rgba(6,48,64,.9) 0,rgba(6,48,64,.78) 45%,rgba(6,48,64,0) 82%)}}
