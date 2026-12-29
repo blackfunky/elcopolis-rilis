@@ -17,6 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@700;900&display=swap">
 <link rel="stylesheet" href="gaya.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <header class="depan">
@@ -24,11 +25,13 @@
     <source media="(max-width: 760px)" srcset="img/papan-tegak.jpg" width="1000" height="1416">
     <img src="img/papan.jpg" width="2200" height="1238" alt="Papan Elcopolis di atas pulau, dikelilingi laut, awan, dan balon udara">
   </picture>
+  <video id="film" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  <div class="langit" aria-hidden="true"><img src="img/awan.png" alt=""><img src="img/awan.png" alt=""><img src="img/pesawat.png" alt=""></div>
   <nav aria-label="Bagian halaman">
-    <a href="#menang">Cara menang</a><a href="#skill">Skill</a><a href="#mode">Mode</a><a href="#pasang">Memasang</a><a href="#baru">Yang baru</a>
+    <a href="#menang">Cara menang</a><a href="#coba">Coba</a><a href="#skill">Skill</a><a href="#mode">Mode</a><a href="#pasang">Memasang</a><a href="#baru">Yang baru</a>
   </nav>
   <div class="judul">
-    <h1>Elcopolis <span>Eltraventure</span></h1>
+    <h1 aria-label="Elcopolis Eltraventure"><b data-huruf aria-hidden="true">Elcopolis</b> <span data-huruf aria-hidden="true">Eltraventure</span></h1>
     <p>Kuasai kota, bangun landmark, dan menangkan dunia melalui strategi kartu skill.</p>
     <a class="unduh" id="unduh" href="https://github.com/blackfunky/elcopolis-rilis/releases/latest">Unduh untuk Android</a>
     <p class="rinci"><span id="versi">Versi terbaru</span>, gratis. Untuk Android 8 ke atas, HP 64-bit.</p>
@@ -49,25 +52,37 @@
   </div>
 </section>
 
-<section id="skill" class="laut">
+<section id="coba" class="laut">
+  <svg class="ombak atas" viewBox="0 0 2400 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 5 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V70H0Z"/><path d="M0 50Q150 22 300 50T600 50T900 50T1200 50T1500 50T1800 50T2100 50T2400 50V70H0Z"/></svg>
+  <img class="balon" src="img/balon.png" alt="" aria-hidden="true" loading="lazy">
+  <div class="isi dua main">
+    <div>
+      <h2>Coba satu putaran</h2>
+      <p class="antar">Lempar dadunya dan lihat Anda mendarat di mana. Ini hanya cicipan: di game aslinya, tiga lawan sudah menunggu dengan kartu mereka.</p>
+      <button type="button" class="unduh" id="lempar">Lempar dadu</button>
+      <p class="uang">Uang Anda <strong id="uang">$2.500</strong></p>
+    </div>
+    <div class="arena" id="arena">
+      <div class="tengah"><div class="dadu" id="dadu" aria-hidden="true"></div><p id="hasil" aria-live="polite"><strong>START</strong>Lempar dadu untuk mulai berjalan.</p></div>
+    </div>
+  </div>
+  <svg class="ombak bawah" viewBox="0 0 2400 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 5 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V70H0Z"/><path d="M0 50Q150 22 300 50T600 50T900 50T1200 50T1500 50T1800 50T2100 50T2400 50V70H0Z"/></svg>
+</section>
+
+<section id="skill" class="kertas">
   <div class="isi">
     <h2>30 skill, 30 adegan</h2>
-    <p class="antar">Tiap kartu hanya ada satu di setiap pertandingan, dan masing-masing punya adegannya sendiri di papan.</p>
-    <div class="adegan">
-      <figure class="besar"><img src="img/flood.jpg" width="960" height="720" loading="lazy" alt="Ombak besar menyapu petak Pelabuhan Sydney"><figcaption>Flood</figcaption></figure>
-      <figure><img src="img/wings.jpg" width="960" height="720" loading="lazy" alt="Sayap bercahaya terbuka di belakang seorang pemain"><figcaption>Angel Wings</figcaption></figure>
-      <figure><img src="img/sword.jpg" width="960" height="720" loading="lazy" alt="Pedang besar terhunus di depan pemain dengan cahaya di sekelilingnya"><figcaption>King Arthur's Sword</figcaption></figure>
-      <figure><img src="img/blizzard.jpg" width="960" height="720" loading="lazy" alt="Kristal es tumbuh di petak Meksiko"><figcaption>Blizzard</figcaption></figure>
-      <figure><img src="img/treasure.jpg" width="960" height="720" loading="lazy" alt="Peti harta terbuka dan koin melompat keluar"><figcaption>Old Treasure Map</figcaption></figure>
-    </div>
+    <p class="antar">Tiap kartu hanya ada satu di setiap pertandingan. Semua adegan di bawah ini direkam langsung dari game. Kartu Attack terkunci sampai Anda melewati START.</p>
     <div class="saring" role="group" aria-label="Jenis kartu">
       <button type="button" data-jenis="A" aria-pressed="true">Attack (12)</button><button type="button" data-jenis="D" aria-pressed="false">Defense (8)</button><button type="button" data-jenis="G" aria-pressed="false">Gameplay (10)</button>
     </div>
-    <ul class="kartu" id="kartu" aria-live="polite"></ul>
+    <ul class="kartu" id="kartu"></ul>
   </div>
 </section>
 
-<section id="mode" class="kertas">
+<section id="mode" class="laut">
+  <svg class="ombak atas" viewBox="0 0 2400 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 5 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V70H0Z"/><path d="M0 50Q150 22 300 50T600 50T900 50T1200 50T1500 50T1800 50T2100 50T2400 50V70H0Z"/></svg>
+  <img class="awan kiri" src="img/awan.png" alt="" aria-hidden="true" loading="lazy">
   <div class="isi dua">
     <div>
       <h2>Sendiri, satu HP, atau online</h2>
@@ -82,6 +97,7 @@
       <div><dt>Ranked</dt><dd>4 pemain tanpa bot. Dapat RP dan XP, mulai dari rank Tourist.</dd></div>
     </dl>
   </div>
+  <svg class="ombak bawah biru" viewBox="0 0 2400 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 5 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V70H0Z"/><path d="M0 50Q150 22 300 50T600 50T900 50T1200 50T1500 50T1800 50T2100 50T2400 50V70H0Z"/></svg>
 </section>
 
 <section class="pelancong" aria-label="Delapan pelancong">
@@ -111,6 +127,8 @@
 </section>
 
 <section id="baru" class="laut">
+  <svg class="ombak atas" viewBox="0 0 2400 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q150 5 300 40T600 40T900 40T1200 40T1500 40T1800 40T2100 40T2400 40V70H0Z"/><path d="M0 50Q150 22 300 50T600 50T900 50T1200 50T1500 50T1800 50T2100 50T2400 50V70H0Z"/></svg>
+  <img class="awan" src="img/awan.png" alt="" aria-hidden="true" loading="lazy">
   <div class="isi">
     <h2>Yang baru</h2>
     <div id="rilis" class="rilis"></div>
@@ -122,6 +140,7 @@
 <footer>
   <div class="isi"><p>Elcopolis: Eltraventure. Uang di dalam game bukan uang sungguhan, dan tidak ada yang dijual di dalamnya.</p></div>
 </footer>
+<div class="jejak" id="jejak" aria-hidden="true"></div>
 <script src="data.js"></script>
 <script src="laman.js"></script>
 </body>
