@@ -1,6 +1,22 @@
 // Written by tools/website-data.js. Do not change it by hand.
-const APK_SIZE = 72838324;
+const APK_SIZE = 73010356;
 const RELEASES = [
+ {
+  "version": "1.10",
+  "date": "2026-12-30",
+  "notes": [
+   "Kartu petak: ketuk petak mana pun, atau saat mau membeli, untuk melihat harga rumah, harga landmark, dan sewa dengan semua pengalinya.",
+   "Tagihan sewa: terlihat dari mana jumlahnya, misalnya sewa awal, Landmark ×4, dan kelompok lengkap ×2.",
+   "Petunjuk di kartu beli kalau petak itu melengkapi kelompok Anda, atau kalau lawan sangat membutuhkannya.",
+   "Kabar di pinggir layar saat ada yang membayar sewa kepada Anda.",
+   "Ringkasan di akhir pertandingan: sewa terbesar, petak paling untung, dan siapa yang paling banyak membayar.",
+   "Kamera Tetap: mengikuti pelancong tanpa berputar, untuk yang pusing dengan kamera Ikuti.",
+   "Petak yang sudah dimiliki menampilkan sewanya di papan, bukan lagi harga belinya.",
+   "Layar HP tidak lagi terkunci sendiri selama game terbuka, juga saat menunggu teman di room.",
+   "Kalimat di ketujuh latihan ditulis ulang supaya lebih jelas: apa yang terjadi, kenapa, dan tombol mana yang diketuk.",
+   "Kamera Ikuti kembali ke pemainnya dulu sebelum dadu dilempar, juga setelah skill mengenai petak yang jauh."
+  ]
+ },
  {
   "version": "1.9.1",
   "date": "2026-12-29",
@@ -27,15 +43,6 @@ const RELEASES = [
    "Penonton di room Private: sampai 4 teman bisa menonton, termasuk host. Kartu rahasia pemain tetap tersembunyi.",
    "Kotak chat di halaman room: pesan terbaru selalu terlihat, ketuk untuk menulis.",
    "Pilihan di halaman room diringkas supaya muat dalam satu layar."
-  ]
- },
- {
-  "version": "1.7",
-  "date": "2026-12-29",
-  "notes": [
-   "Voice di semua mode online: private room, Casual, dan Ranked. Mikrofon tetap mati sampai Anda menyalakannya.",
-   "Tanda mikrofon di panel pemain: abu-abu berarti menyala, hijau berarti sedang bicara, headphone berarti hanya mendengar.",
-   "Voice tersambung lagi sendiri setelah layar HP terkunci."
   ]
  }
 ];
