@@ -1,6 +1,17 @@
 // Written by tools/website-data.js. Do not change it by hand.
-const APK_SIZE = 73079988;
+const APK_SIZE = 73100468;
 const RELEASES = [
+ {
+  "version": "1.12",
+  "date": "2026-12-31",
+  "notes": [
+   "Memilih petak sekarang lewat kartu: terlihat sewanya, sisa uang Anda, dan akibatnya. Salah ketuk tinggal tekan Pilih lain.",
+   "Kartu itu muncul untuk Traveling, Black Hole, Blizzard, Earthquake, Flood, Stock Market, Shield Generator, dan pilihan petak lainnya.",
+   "Menjual aset untuk membayar utang bisa dengan mengetuk papan. Kartunya menunjukkan apakah utang sudah lunas dan berapa sisa uangnya.",
+   "Pembaruan game menunjukkan langkahnya: mengunduh, menyiapkan, lalu memasang.",
+   "Tombol Perbarui selalu terlihat, tidak lagi tersembunyi di bawah catatan yang panjang."
+  ]
+ },
  {
   "version": "1.11",
   "date": "2026-12-31",
@@ -40,17 +51,6 @@ const RELEASES = [
   "date": "2026-12-29",
   "notes": [
    "Dadu tidak lagi mendarat di luar papan saat kamera masih berputar ke sisi lain."
-  ]
- },
- {
-  "version": "1.9",
-  "date": "2026-12-29",
-  "notes": [
-   "Adegan sendiri untuk ke-30 skill: ombak Flood, badai Blizzard, bangunan runtuh karena Earthquake, sayap Angel Wings, dan lainnya.",
-   "Kamera ikut saat skill dipakai: ke pemakainya, ke sasarannya, dan ke pemain yang menangkis. Geser layar kalau ingin melihat sendiri.",
-   "Seluruh papan terlihat saat Anda memilih petak sasaran.",
-   "Kamera Papan dan Ikuti sekarang lurus, jadi nama dan harga petak di sisi pemain lebih mudah dibaca.",
-   "Bendera pemilik lebih kecil dan tidak lagi menutupi harga petak."
   ]
  }
 ];
