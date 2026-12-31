@@ -1,6 +1,24 @@
 // Written by tools/website-data.js. Do not change it by hand.
-const APK_SIZE = 73010356;
+const APK_SIZE = 73079988;
 const RELEASES = [
+ {
+  "version": "1.11",
+  "date": "2026-12-31",
+  "notes": [
+   "Ajakan teman muncul sebagai pop-up di semua halaman, juga di menu utama dan di dalam room.",
+   "Teman yang sudah punya room sendiri bisa diajak, dan pindah ke room Anda dengan sekali ketuk.",
+   "Tombol + Teman di kursi room, untuk berteman dengan orang yang baru bergabung. Permintaan teman juga muncul sebagai pop-up.",
+   "Piggy Bank bertanya sendiri lewat kartu di awal giliran: simpan, ambil, atau biarkan. Kalau dibiarkan, ditanya lagi 3 giliran kemudian.",
+   "Construction Helmet langsung menjadi pilihan di kartu petak: saat mau membangun Landmark, dan tepat setelah membeli rumah.",
+   "Kartu pop-up saat Anda diserang: terlihat siapa penyerangnya, apa yang terancam, dan kartu apa yang bisa menahannya.",
+   "Kartu pop-up untuk Slick Touch lengkap dengan harganya, untuk Devil's Contract, dan untuk semua skill yang bisa dipakai saat mendarat.",
+   "Under Construction dipasang langsung di papan: ketuk petaknya, geser kalau perlu, lalu pasang.",
+   "Petak untuk Shield Generator dan aset taruhan Devil's Contract bisa dipilih dengan mengetuk papan.",
+   "Magnetic Core hanya ditawarkan kalau ada lawan dalam jarak 3 petak, jadi tidak terpakai percuma.",
+   "Daftar teman menunjukkan siapa yang sedang di room atau mencari lawan. Tulisan Diundang hanya muncul kalau ajakannya sampai.",
+   "Petunjuk latihan pindah ke samping papan, jadi tidak menutupi petak di baris bawah."
+  ]
+ },
  {
   "version": "1.10",
   "date": "2026-12-30",
@@ -34,16 +52,6 @@ const RELEASES = [
    "Kamera Papan dan Ikuti sekarang lurus, jadi nama dan harga petak di sisi pemain lebih mudah dibaca.",
    "Bendera pemilik lebih kecil dan tidak lagi menutupi harga petak."
   ]
- },
- {
-  "version": "1.8",
-  "date": "2026-12-29",
-  "notes": [
-   "Room Casual dan Ranked: main bersama teman dan tetap dapat XP atau RP. Kursi kosong diisi pemain dari antrean.",
-   "Penonton di room Private: sampai 4 teman bisa menonton, termasuk host. Kartu rahasia pemain tetap tersembunyi.",
-   "Kotak chat di halaman room: pesan terbaru selalu terlihat, ketuk untuk menulis.",
-   "Pilihan di halaman room diringkas supaya muat dalam satu layar."
-  ]
  }
 ];
 const SKILLS = [
@@ -66,7 +74,7 @@ const SKILLS = [
  [
   "A03",
   "Magnetic Core",
-  "Saat mendarat di aset yang sudah Anda miliki",
+  "Saat mendarat di aset yang sudah Anda miliki, kalau ada lawan di dekatnya",
   "Semua lawan dalam jarak 3 petak ke depan dan ke belakang tertarik ke petak Anda, lalu berurusan dengan sewanya.",
   "Hanya Angel Wings dan Personal Shield yang bisa menahan tarikannya.",
   "3 giliran"
@@ -283,7 +291,7 @@ const SKILLS = [
   "G10",
   "Piggy Bank",
   "Sebelum melempar dadu",
-  "Simpan uang di celengan yang tumbuh 10% tiap giliran Anda. Isinya bisa ditambah atau diambil lagi tiap 3 giliran.",
+  "Simpan uang di celengan yang tumbuh 10% tiap giliran Anda. Tiap 3 giliran Anda ditanya: simpan, ambil, atau biarkan.",
   "Aman dari Charming Parfume, denda penjara, dan Devil's Contract, tetapi hangus kalau Anda bangkrut.",
   "Terbuka tiap 3 giliran"
  ]
