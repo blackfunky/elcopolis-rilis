@@ -1,6 +1,23 @@
 // Written by tools/website-data.js. Do not change it by hand.
-const APK_SIZE = 73100468;
+const APK_SIZE = 81061252;
 const RELEASES = [
+ {
+  "version": "1.13",
+  "date": "2027-01-02",
+  "notes": [
+   "Delapan karakter berpenampilan baru, di gambar dan di bidak 3D. The Backpacker sekarang perempuan, The Explorer laki-laki.",
+   "Foto profil bisa diganti: unggah foto sendiri, atau pilih gambar karakter atau kartu skill. Foto sendiri terlihat oleh semua pemain.",
+   "Foto yang tidak pantas bisa dilaporkan lewat profil pemainnya. Foto pemain lain juga bisa disembunyikan di Pengaturan.",
+   "Petak yang dimiliki berwarna sesuai warna pemiliknya, jadi terlihat dari jauh milik siapa.",
+   "Saat memilih kartu, terlihat siapa yang sedang memilih, jenis kartunya, urutannya, dan sisa waktunya. Isi kartu tetap rahasia.",
+   "Setiap pindah giliran muncul tulisan giliran siapa, dan tulisan Giliran Anda! yang lebih besar.",
+   "Profil mengikuti rank Anda: persentase menang, posisi akhir, cara menang, skill tersering, dan lawan tersering.",
+   "Riwayat bisa disaring per mode dan dibuka di tempat. Ketuk pemain untuk profilnya, atau kartu untuk isinya.",
+   "Tombol Main lagi setelah pertandingan dari room: semua kembali ke room yang sama dengan sekali ketuk.",
+   "Boxing Glove, kartu event, Magnetic Core, dan Black Hole melewati aset Anda yang sedang dikuasai lawan untuk sementara.",
+   "Giliran berakhir sendiri kalau sudah tidak ada yang bisa dilakukan."
+  ]
+ },
  {
   "version": "1.12",
   "date": "2026-12-31",
@@ -44,13 +61,6 @@ const RELEASES = [
    "Layar HP tidak lagi terkunci sendiri selama game terbuka, juga saat menunggu teman di room.",
    "Kalimat di ketujuh latihan ditulis ulang supaya lebih jelas: apa yang terjadi, kenapa, dan tombol mana yang diketuk.",
    "Kamera Ikuti kembali ke pemainnya dulu sebelum dadu dilempar, juga setelah skill mengenai petak yang jauh."
-  ]
- },
- {
-  "version": "1.9.1",
-  "date": "2026-12-29",
-  "notes": [
-   "Dadu tidak lagi mendarat di luar papan saat kamera masih berputar ke sisi lain."
   ]
  }
 ];
