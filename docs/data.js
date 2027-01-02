@@ -1,6 +1,14 @@
 // Written by tools/website-data.js. Do not change it by hand.
-const APK_SIZE = 81061252;
+const APK_SIZE = 89449860;
 const RELEASES = [
+ {
+  "version": "1.13.1",
+  "date": "2027-01-02",
+  "notes": [
+   "Bidak 3D dibuat ulang supaya sama dengan gambar karakternya: rambut, telinga, kamera, tas, dan sepatu sekarang benar-benar berbentuk.",
+   "Sepatu The Photographer tidak lagi melayang, dan wajah serta rambut semua bidak tidak lagi tampak pucat."
+  ]
+ },
  {
   "version": "1.13",
   "date": "2027-01-02",
@@ -45,22 +53,6 @@ const RELEASES = [
    "Magnetic Core hanya ditawarkan kalau ada lawan dalam jarak 3 petak, jadi tidak terpakai percuma.",
    "Daftar teman menunjukkan siapa yang sedang di room atau mencari lawan. Tulisan Diundang hanya muncul kalau ajakannya sampai.",
    "Petunjuk latihan pindah ke samping papan, jadi tidak menutupi petak di baris bawah."
-  ]
- },
- {
-  "version": "1.10",
-  "date": "2026-12-30",
-  "notes": [
-   "Kartu petak: ketuk petak mana pun, atau saat mau membeli, untuk melihat harga rumah, harga landmark, dan sewa dengan semua pengalinya.",
-   "Tagihan sewa: terlihat dari mana jumlahnya, misalnya sewa awal, Landmark ×4, dan kelompok lengkap ×2.",
-   "Petunjuk di kartu beli kalau petak itu melengkapi kelompok Anda, atau kalau lawan sangat membutuhkannya.",
-   "Kabar di pinggir layar saat ada yang membayar sewa kepada Anda.",
-   "Ringkasan di akhir pertandingan: sewa terbesar, petak paling untung, dan siapa yang paling banyak membayar.",
-   "Kamera Tetap: mengikuti pelancong tanpa berputar, untuk yang pusing dengan kamera Ikuti.",
-   "Petak yang sudah dimiliki menampilkan sewanya di papan, bukan lagi harga belinya.",
-   "Layar HP tidak lagi terkunci sendiri selama game terbuka, juga saat menunggu teman di room.",
-   "Kalimat di ketujuh latihan ditulis ulang supaya lebih jelas: apa yang terjadi, kenapa, dan tombol mana yang diketuk.",
-   "Kamera Ikuti kembali ke pemainnya dulu sebelum dadu dilempar, juga setelah skill mengenai petak yang jauh."
   ]
  }
 ];
